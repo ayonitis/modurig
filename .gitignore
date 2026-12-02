@@ -1,0 +1,22 @@
+/node_modules/
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local logs, temporary files and tooling caches
+*.log
+*.tmp
+*.swp
+/coverage/
+/.tmp/
+/temp/
+/.turbo/
+/.vercel/
+.DS_Store
+Thumbs.db
