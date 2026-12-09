@@ -1,0 +1,229 @@
+.retailer-directory,
+.retailer-deals-grid,
+.retailer-profile-offers {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.retailer-directory__card,
+.retailer-deal,
+.retailer-profile-offer {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+}
+
+.retailer-directory__card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 12px;
+  height: 100%;
+}
+
+.retailer-directory__card:hover {
+  border-color: var(--control-border);
+}
+
+.retailer-directory__card:hover h2 {
+  color: var(--action);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.retailer-directory__copy {
+  display: grid;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.retailer-directory__title,
+.retailer-profile-flags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.retailer-directory__title h2 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.retailer-directory__arrow {
+  margin-block-start: 3px;
+  color: var(--action);
+}
+
+.retailer-profile-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 12px 16px;
+}
+
+.retailer-demo-chip {
+  background: var(--info-fill);
+  color: var(--info-ink);
+}
+
+.retailer-profile-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 8px 24px;
+}
+
+.retailer-profile-meta dt,
+.retailer-listing-values dt {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.retailer-profile-meta ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+}
+
+.retailer-profile-offer {
+  display: grid;
+  align-items: start;
+  gap: 12px;
+}
+
+.retailer-offer-product {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.retailer-offer-product > div {
+  min-width: 0;
+}
+
+.retailer-offer-image {
+  flex: none;
+  border-radius: var(--radius-control);
+  background: var(--surface-subtle);
+  object-fit: cover;
+}
+
+.retailer-offer-product h3 .text-link {
+  min-height: 44px;
+  font-size: 1.125rem;
+  overflow-wrap: anywhere;
+}
+
+.retailer-listing-values {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.retailer-listing-values dd {
+  overflow-wrap: anywhere;
+}
+
+.retailer-listing-values dd:has(strong),
+.retailer-deal-price strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.retailer-listing-values dd:not(:has(strong)) {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.retailer-listing-lowest {
+  color: var(--action);
+}
+
+.retailer-offer-source {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding-block-start: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.retailer-deal h3 .text-link {
+  font-size: 1.125rem;
+  overflow-wrap: anywhere;
+}
+
+.retailer-deal-lowest {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 12px;
+  padding-block: 8px;
+}
+
+.retailer-deal-lowest strong {
+  color: var(--action);
+  font: 600 1.25rem/1.3 var(--font-heading);
+  font-variant-numeric: tabular-nums;
+}
+
+.retailer-deal-offers > li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: start;
+  gap: 4px 12px;
+  padding-block: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.retailer-deal-offers a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--action);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.retailer-deal-offers a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.retailer-deal-offers .state-chip {
+  margin-inline-start: 8px;
+}
+
+.retailer-deal-price {
+  display: grid;
+  gap: 4px;
+  padding-block-start: 9px;
+}
+
+@media (min-width: 640px) {
+  .retailer-directory__card,
+  .retailer-deal,
+  .retailer-profile-offer {
+    padding: 20px;
+  }
+}
+
+@media (min-width: 768px) {
+  .retailer-directory,
+  .retailer-deals-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .retailer-profile-offer {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  }
+
+  .retailer-offer-source {
+    grid-column: 1 / -1;
+  }
+}

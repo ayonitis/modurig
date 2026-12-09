@@ -92,7 +92,7 @@ export default function Home() {
         <div className="section-heading"><div><h2 id="retailer-title">Featured retailers</h2><p>Fictional profiles for this demo</p></div><a className="text-link" href="/retailers/">Explore retailers <ArrowRight size={16} aria-hidden="true" /></a></div>
         <ul className="retailer-list">
           {retailers.slice(0, 3).map((retailer) => (
-            <li key={retailer.slug}><a href={`/retailers/${retailer.slug}/`}><span className="icon-tile"><Store size={20} aria-hidden="true" /></span><span><strong>{retailer.name}</strong><small>{retailer.location} · {retailer.summary}</small></span><ArrowUpRight size={16} aria-hidden="true" /></a></li>
+            <li key={retailer.slug}><a href={`/retailers/${retailer.slug}/`}><span className="icon-tile"><Store size={20} aria-hidden="true" /></span><span><strong>{retailer.name}</strong>{retailer.sponsored && <span className="home-sponsor">Sponsored</span>}<small>{retailer.location} · {retailer.summary}</small></span><ArrowUpRight size={16} aria-hidden="true" /></a></li>
           ))}
         </ul>
       </section>

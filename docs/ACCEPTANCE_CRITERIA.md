@@ -1,6 +1,6 @@
 # ModuRig acceptance criteria
 
-These are future implementation and release checks. Use the [page inventory](PRODUCT_BRIEF.md) and [fixture strategy](DEMO_DATA_STRATEGY.md) to set up each scenario.
+Use these implementation and release checks for regression testing. Use the [page inventory](PRODUCT_BRIEF.md) and [fixture strategy](DEMO_DATA_STRATEGY.md) to set up each scenario.
 
 | Area | Pass condition |
 | --- | --- |
@@ -30,3 +30,17 @@ Refresh and reopen on the same origin after favourite add/remove and build creat
 At 320px and 200% text zoom, verify reflow without page-wide horizontal overflow, with wider comparison tables locally scrollable. Verify desktop split and mobile stacked builder, keyboard-only journeys, visible focus, dialog Escape and focus return, screen-reader labels and status feedback, contrast and reduced motion.
 
 Confirm there are no cart, checkout, payments, orders, delivery, customer authentication, retailer purchase links, external retailer redirects, backend or database, real integrations, live pricing or interactive 3D Builder. Verify data and timestamps are visibly identified as demo and that local saves require no network calls.
+
+## Release-readiness checklist
+
+| Area | Status | Evidence and limits |
+| --- | --- | --- |
+| Functional correctness | Verified | Navigation, search and filters, product details and offers, comparison and history, Builder and Workspace, retailer and supporting pages. All 138 HTTP targets resolved. |
+| Responsive | Verified for the tested routes | Chrome and Edge at seven widths from 320 to 1440 px. Comparison and offer scrolling stay within their regions. |
+| Accessibility | Partially verified | Keyboard workflows, labels, focus, landmarks, image alternatives, tables, tested token contrast, reduced motion and representative 200% text scaling passed. Screen-reader testing remains open. |
+| Cross-browser | Partially verified | Full workflows in Chrome. Representative layout, themes and accessibility metadata in Edge. Firefox and Safari were unavailable. |
+| Performance | Partially verified | Static export, local font loading, WebP sizes and gzip JavaScript estimates reviewed. Lighthouse and field performance remain unmeasured. |
+| Security and integrity | Verified within audit scope | npm audit reported no known locked dependency vulnerabilities. Credential-pattern scan, input handling, storage recovery and contact non-transmission reviewed. |
+| Build stability | Verified | All 19 tests, lint, strict TypeScript and production export passed. |
+| Demo limitations | Verified and documented | Fictional retailer listings and prices, browser-local data and limited compatibility estimates. |
+| Publication | Deferred | Controlled release is recommended. Publication awaits authorization. |

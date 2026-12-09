@@ -39,6 +39,7 @@ export const offers: readonly RetailerOffer[] = [
   offer("trace-nvme-1tb", "rig-corner", 8000, "available"),
   offer("ridge-r7-9700", "benchline-hardware", 31900, "available"),
   offer("coreline-i5-14400", "rig-corner", 21500, "available"),
+  offer("coreline-i7-14700", "rig-corner", 41500, "available"),
   offer("vector-arc-a580", "circuit-shelf", 23500, "available"),
   offer("vector-aura-5060", "bracket-components", 47500, "unavailable"),
   offer("junction-b650m", "benchline-hardware", 16600, "available"),

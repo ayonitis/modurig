@@ -26,7 +26,9 @@ export function SiteFooter() {
         <nav aria-label="ModuRig information" className="footer-links">
           <h2>ModuRig</h2>
           <a href="/about/">About</a>
-          <a href="/workspace#favourites">Favourites</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/contact/">Contact &amp; support</a>
+          <a href="/workspace/#favourites">Favourites</a>
           <a href="/workspace/#saved-builds">Saved Builds</a>
         </nav>
       </div>

@@ -18,3 +18,7 @@ Plan for approximately 8–11 weeks. Durations are rough estimates and assume se
 ## One task at a time
 
 Select the next dependency-ready task, agree on its scope and observable checks, then implement and verify it. Record the outcome and unresolved items in [Progress](PROGRESS.md) before selecting the next task. Temporary internal links may be exercised against route placeholders until their destination phases. Phase 2 starts only after user approval.
+
+## Release status
+
+Wave 5 closed the planned Phase 10 verification work. The tested static demo is ready for a controlled release. Release publication requires separate approval. See [Progress](PROGRESS.md#wave-5) and the [release-readiness checklist](ACCEPTANCE_CRITERIA.md#release-readiness-checklist).

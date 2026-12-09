@@ -1,3 +1,4 @@
+import { FavouriteButton } from "@/components/favourites";
 import { notFound } from "next/navigation";
 import { ArrowRight, GitCompareArrows } from "lucide-react";
 import { ProductCard } from "@/components/product-card";
@@ -53,6 +54,7 @@ export default async function ProductPage({ params }: Props) {
         <h1>{product.name}</h1>
         <p>Manufacturer {product.brand} · Model {product.model} · Demo product</p>
         <a className="button button-secondary" href={`/compare/?product=${slug}`}><GitCompareArrows size={16} aria-hidden="true" /> Compare</a>
+        <FavouriteButton slug={slug} name={product.name} />
       </header>
       <section className="product-overview" aria-label="Product overview">
         <ProductGallery images={product.images} />
