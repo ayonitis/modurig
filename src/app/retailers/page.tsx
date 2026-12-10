@@ -1,13 +1,11 @@
+import { pageMetadata } from "@/lib/metadata";
 import { ArrowRight, Store } from "lucide-react";
 import { retailers } from "@/lib/discovery";
 import { offers } from "@/lib/offers";
 import "@/components/discovery-pages.css";
 import "@/components/retailer-pages.css";
 
-export const metadata = {
-  title: "Retailers",
-  description: "Browse fictional Bangladesh retailer profiles and their curated demo listings.",
-};
+export const metadata = pageMetadata("/retailers/", "Retailers", "Browse fictional Bangladesh retailer profiles and see their associated demo component listings.");
 
 export default function RetailersPage() {
   const directory = [...retailers].sort((a, b) => Number(b.sponsored) - Number(a.sponsored) || a.name.localeCompare(b.name));

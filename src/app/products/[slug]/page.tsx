@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/metadata";
 import { FavouriteButton } from "@/components/favourites";
 import { notFound } from "next/navigation";
 import { ArrowRight, GitCompareArrows } from "lucide-react";
@@ -22,7 +23,7 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const product = products.find((item) => item.slug === slug);
-  return product ? { title: product.name, description: product.description } : {};
+  return product ? pageMetadata(`/products/${slug}/`, product.name, `${product.name} is a demo component. ${product.description}`) : {};
 }
 
 function socketChecks(product: Product) {

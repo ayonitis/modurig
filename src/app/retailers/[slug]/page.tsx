@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/metadata";
 import { Store } from "lucide-react";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -23,7 +24,7 @@ const observationDate = new Intl.DateTimeFormat("en-BD", {
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const retailer = retailerBySlug.get(slug);
-  return retailer ? { title: retailer.name, description: `Fictional demo retailer. ${retailer.summary}.` } : {};
+  return retailer ? pageMetadata(`/retailers/${slug}/`, retailer.name, `${retailer.name} is a fictional demo retailer. ${retailer.summary}.`) : {};
 }
 
 export default async function RetailerPage({ params }: Props) {

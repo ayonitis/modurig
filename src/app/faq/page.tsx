@@ -1,7 +1,8 @@
+import { pageMetadata } from "@/lib/metadata";
 import "@/components/discovery-pages.css";
 import "@/components/workspace.css";
 
-export const metadata = { title: "Frequently asked questions" };
+export const metadata = pageMetadata("/faq/", "Frequently asked questions", "Find answers about demo prices, sponsored listings, compatibility checks and browser-local storage.");
 const questions = [
   ["What is ModuRig?", "A Bangladesh-focused demo for discovering PC components, comparing specifications and planning builds."],
   ["Are listed prices live?", "Prices, availability and timestamps come from curated sample fixtures. They are not current retailer quotes."],

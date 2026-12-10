@@ -1,3 +1,4 @@
+import { siteOrigin } from "@/lib/metadata";
 import type { Metadata } from "next";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/space-grotesk";
@@ -8,6 +9,7 @@ import { THEME_BOOTSTRAP } from "@/lib/theme";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteOrigin),
   title: { default: "ModuRig | PC components and build planning", template: "%s | ModuRig" },
   description: "Discover PC components, compare demo retailer prices and plan a PC build in Bangladesh.",
   icons: { icon: "/brand/modurig-favicon.svg" },

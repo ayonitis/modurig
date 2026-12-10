@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/metadata";
 import Image from "next/image";
 import {
   ArrowDown, ArrowRight, ArrowUpRight, Blocks, CircuitBoard, Cpu, Fan, Gamepad2, GitCompareArrows,
@@ -13,6 +14,8 @@ const benefits = [
   { icon: GitCompareArrows, label: "Compare your options", description: "See where specs and listed prices differ.", href: "/compare" },
   { icon: Layers, label: "Plan a complete build", description: "Start with a CPU and work through the build.", href: "/builder" },
 ];
+
+export const metadata = pageMetadata("/", "ModuRig | PC components and build planning", "Explore PC components, compare demo retailer-listed prices in BDT, and plan a PC build for Bangladesh.");
 
 export default function Home() {
   return (

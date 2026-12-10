@@ -44,3 +44,9 @@ Confirm there are no cart, checkout, payments, orders, delivery, customer authen
 | Build stability | Verified | All 19 tests, lint, strict TypeScript and production export passed. |
 | Demo limitations | Verified and documented | Fictional retailer listings and prices, browser-local data and limited compatibility estimates. |
 | Publication | Deferred | Controlled release is recommended. Publication awaits authorization. |
+
+## Wave 7 production refinement
+
+- Catalogue browse and direct NVMe search each measure CLS of 0.10 or less on cold local production-export loads at 320 × 800 and 1440 × 900. Verified in Chromium across three standard runs and one throttled run per combination.
+- The static export provides valid robots.txt and sitemap.xml, 39 unique indexable canonical URLs, distinct titles and descriptions, social preview metadata, and noindex on Builder, Compare, Workspace and Contact. Verified against the local export.
+- Normal workflows run with the configured headers, and a framing attempt is blocked. Verified in Chromium using a local static server that mirrored vercel.json. Confirm header delivery and crawler files at the production origin after publication.

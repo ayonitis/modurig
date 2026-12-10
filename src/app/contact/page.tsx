@@ -1,8 +1,9 @@
+import { pageMetadata } from "@/lib/metadata";
 import { ContactDemo } from "@/components/contact-demo";
 import "@/components/discovery-pages.css";
 import "@/components/workspace.css";
 
-export const metadata = { title: "Contact and support" };
+export const metadata = pageMetadata("/contact/", "Contact and support", "Find ModuRig demo support and try a local contact form that does not send or store messages.", false);
 
 export default function ContactPage() {
   return <div className="shell-container discovery-page">

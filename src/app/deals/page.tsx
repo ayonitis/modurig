@@ -1,13 +1,11 @@
+import { pageMetadata } from "@/lib/metadata";
 import { ArrowRight } from "lucide-react";
 import { products } from "@/lib/discovery";
 import { availabilityLabels, formatBdt, lowestListedPrice, offersForProduct, rankOffers } from "@/lib/offers";
 import "@/components/discovery-pages.css";
 import "@/components/retailer-pages.css";
 
-export const metadata = {
-  title: "Deals",
-  description: "Compare prices across curated demo listings for PC components.",
-};
+export const metadata = pageMetadata("/deals/", "Deals", "Compare sample BDT prices and availability across fictional retailers. The current demo contains no verified promotions.");
 
 export default function DealsPage() {
   const comparisons = products.flatMap((product) => {

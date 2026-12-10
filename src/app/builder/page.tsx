@@ -1,7 +1,8 @@
+import { pageMetadata } from "@/lib/metadata";
 import { BuilderEntry } from "@/components/builder-workspace";
 import "@/components/discovery-pages.css";
 
-export const metadata = { title: "PC Builder" };
+export const metadata = pageMetadata("/builder/", "PC Builder", "Plan a PC across eight component slots, check supported demo compatibility rules, and estimate costs in BDT.", false);
 
 export default function BuilderPage() {
   return <div className="shell-container discovery-page">

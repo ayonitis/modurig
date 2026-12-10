@@ -1,7 +1,8 @@
+import { pageMetadata } from "@/lib/metadata";
 import { ComparisonWorkspace } from "@/components/comparison-workspace";
 import "@/components/discovery-pages.css";
 
-export const metadata = { title: "Compare components" };
+export const metadata = pageMetadata("/compare/", "Compare components", "Compare two to four components in the same category using demo specifications and retailer-listed prices.", false);
 
 export default function ComparePage() {
   return <div className="shell-container discovery-page">

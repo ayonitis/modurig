@@ -1,8 +1,9 @@
+import { pageMetadata } from "@/lib/metadata";
 import { BuilderWorkspace } from "@/components/builder-workspace";
 import { WorkspaceFavourites } from "@/components/favourites";
 import "@/components/discovery-pages.css";
 
-export const metadata = { title: "My Workspace" };
+export const metadata = pageMetadata("/workspace/", "My Workspace", "Review favourites and saved PC builds stored locally in this browser.", false);
 
 export default function WorkspacePage() {
   return <div className="shell-container discovery-page">

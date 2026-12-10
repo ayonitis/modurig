@@ -1,7 +1,8 @@
+import { pageMetadata } from "@/lib/metadata";
 import "@/components/discovery-pages.css";
 import "@/components/workspace.css";
 
-export const metadata = { title: "About ModuRig" };
+export const metadata = pageMetadata("/about/", "About", "Learn how ModuRig presents PC components, fictional retailer listings, sponsorship and build planning for Bangladesh.");
 
 export default function AboutPage() {
   return <div className="shell-container discovery-page">

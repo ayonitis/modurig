@@ -21,3 +21,11 @@ Render useful empty states for no results or no offers, use missing-value labels
 ## Retailers and support
 
 Directory and profile routes resolve fictional retailer metadata from the existing fixtures. Profiles and Deals derive listings and per-product minima from shared offer functions. Deals shows sample comparisons where listings differ and has no historical pricing in its fixture set. The contact form validates sample text locally and has no transmission or storage path.
+
+## Static catalogue loading and discovery
+
+The catalogue Suspense fallback follows the responsive toolbar, filters and card layout. Its decorative placeholders are hidden from assistive technology and its loading message uses a status role. The fallback and hydrated results share a minimum block size so sparse searches keep the footer below the initial viewport. The introduction reserves four lines through 360 px to limit font-related shifts.
+
+The shared route metadata helper uses https://modurig.vercel.app as the canonical origin. Indexable discovery pages appear in the static sitemap. Builder, Compare, Workspace and Contact are crawlable with noindex metadata. Catalogue query strings resolve to the canonical URL for the underlying listing.
+
+The static host applies headers from vercel.json. The CSP addresses framing through frame-ancestors only, preserving the export's existing Next.js and theme scripts. The configuration also sets MIME sniffing protection, a cross-origin referrer policy and restrictions on camera, microphone, geolocation and payment features.

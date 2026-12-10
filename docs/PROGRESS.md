@@ -66,3 +66,11 @@ All 17 Node tests, lint, production export and TypeScript checks passed. The pro
 - QA and independent review found no release blocker within the tested scope. A controlled frontend demo release is appropriate once separately authorized. The application continues to use fictional retailers and sample prices, local storage and limited compatibility estimates. Wave 3–5 changes are uncommitted on main.
 
 See the [release-readiness checklist](ACCEPTANCE_CRITERIA.md#release-readiness-checklist) for the status of each gate.
+
+## Wave 7
+
+- Replaced the catalogue's one-line fallback with a responsive loading layout and reserved space for the introduction on narrow screens.
+- Added robots.txt, a 39-URL sitemap, route-specific canonical and social metadata, and four Vercel response headers.
+- Independent Chromium 159 cold-cache QA measured CLS of 0.001602 at 1440 × 900 and 0.025678 at 320 × 800 on both the catalogue and its NVMe search. Each result repeated across three runs and one throttled run per combination. Throttling used 150 ms latency, 180000 B/s download, 85000 B/s upload and 4× CPU slowdown. The Wave 6 production audit measured 0.937 for desktop catalogue, 0.324 for mobile catalogue and 0.565 for desktop NVMe.
+- Chromium regression checks covered catalogue, comparison, Builder, Workspace and product-detail flows. The local static preview matched the configured response headers and blocked framing. Production delivery, field CLS, new cross-browser checks and screen-reader testing remain open. The catalogue still requires JavaScript to load results.
+- Final workspace checks passed: npm test (19/19), npm run lint, npm run build (47/47 static outputs) and npm run typecheck. HTTP checks covered 43 page metadata responses, all eight category routes, all 21 products, all four retailer profiles, robots.txt, sitemap.xml, the social image and the custom 404. Responsive Chromium QA covered 13 representative pages at 320, 375, 390, 768, 1024, 1280 and 1440 px with no horizontal overflow, asset failures or console errors.
